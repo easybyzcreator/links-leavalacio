@@ -1,0 +1,22 @@
+{
+  "name": "Valacio's Sweets | Party & Bites",
+  "short_name": "Valacio's Sweets",
+  "description": "Valacio's Sweets Party & Bites - Confeitaria artesanal por Lea Valacio",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf7f2",
+  "theme_color": "#faf7f2",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/7xTzGpv0/vs.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://i.ibb.co/7xTzGpv0/vs.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Links Lea Valacio",
+  "description": "Bio linkhub inovador e responsivo para Valacio's Sweets Party & Bites por Lea Valacio com cardápio digital, redes sociais, WhatsApp e seletor de idiomas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
